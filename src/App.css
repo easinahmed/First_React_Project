@@ -1,0 +1,214 @@
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #f5f6fa 0%, #e0e7ff 100%);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* horizontally center */
+  justify-content: center; /* vertically center */
+  gap: 36px;
+  /* max-width: 1100px; */
+  margin: 36px auto;
+  padding: 0 16px;
+}
+
+
+/* Course Card */
+.card {
+  background: #fff;
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(44, 44, 44, 0.13);
+  transition: box-shadow 0.2s, transform 0.2s;
+  margin-bottom: 0;
+  width: 100%;
+  max-width: 420px;
+  /* margin: 0 auto 32px auto; */
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  box-shadow: 0 12px 32px rgba(0,0,0,0.14), 0 3px 12px rgba(60,60,60,0.12);
+  transform: translateY(-4px) scale(1.01);
+}
+
+.card-header {
+  background: #f8fafc;
+  padding: 0;
+  border-bottom: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 22px;
+  border-top-right-radius: 22px;
+  transition: transform 0.3s;
+}
+
+.card:hover .card-image {
+  transform: scale(1.04);
+}
+
+.card-body {
+  padding: 22px 28px 10px 28px;
+  text-align: left;
+}
+
+.course-tag {
+  color: #ff6600;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: inline-block;
+  background: #fff4e6;
+  padding: 4px 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+}
+
+.course-title {
+  font-size: 1.22rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #22223b;
+}
+
+.review {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.stars {
+  color: #ffd60a;
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px 18px 28px;
+  border-top: 1px solid #f0f0f0;
+  background: #f8fafc;
+  border-bottom-left-radius: 22px;
+  border-bottom-right-radius: 22px;
+}
+
+.price {
+  font-weight: bold;
+  color: #1b263b;
+  font-size: 1.1rem;
+}
+
+.discount-btn {
+  background: linear-gradient(90deg, #d90429 60%, #ff4d6d 100%);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(217,4,41,0.08);
+  transition: background 0.3s, transform 0.15s;
+}
+
+.discount-btn:hover {
+  background: linear-gradient(90deg, #9c0320 60%, #ff4d6d 100%);
+  transform: scale(1.06);
+}
+
+/* Student Stats */
+.stats {
+  background: linear-gradient(120deg, #e9f9ec 60%, #d0f4de 100%);
+  border: 1.5px solid #b2dfbb;
+  padding: 32px 24px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(44, 174, 99, 0.06);
+  width: 400px;
+  /* height: 400px; */
+}
+
+.stats h2 {
+  font-size: 2.2rem;
+  color: #2b9348;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.stats h3 {
+  margin-top: 10px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #40916c;
+}
+
+.stats p {
+  margin-top: 14px;
+  color: #444;
+  line-height: 1.6;
+  font-size: 1.02rem;
+}
+
+/* Success Story */
+.success-story{
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(27,27,77,0.10);
+  max-width: 800px;
+  margin: 0 auto;
+  transition: box-shadow 0.3s ease;
+  max-height: 600px;
+  cursor: pointer;
+}
+
+.success-story img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Top and Bottom Rows */
+.top-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.bottom-row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+
